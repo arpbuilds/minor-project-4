@@ -80,13 +80,13 @@ Make sure you have installed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/arpbuilds/shopease-ecommerce.git
+git clone https://github.com/arpbuilds/minor-project-4.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd shopease-ecommerce
+cd minor-project-4
 ```
 
 ### 3. Install dependencies
@@ -118,7 +118,7 @@ npm run preview
 ## 📁 Project Structure
 
 ```text
-shopease-ecommerce/
+minor-project-4/
 │
 ├── public/
 │
@@ -213,26 +213,6 @@ Browser Local Storage is used to preserve cart contents between page refreshes.
 
 Redux selectors are used to retrieve cart items, calculate the total quantity, and calculate the total price.
 
-## 🖼️ Screenshots
-
-Screenshots of the application will be added below.
-
-### Home Page
-
-![ShopEase Home Page](screenshots/home.png)
-
-### Product Catalogue
-
-![ShopEase Product Listing](screenshots/products.png)
-
-### Product Details
-
-![ShopEase Product Details](screenshots/product-details.png)
-
-### Shopping Cart
-
-![ShopEase Shopping Cart](screenshots/cart.png)
-
 ## 📌 Project Scope
 
 ShopEase is a frontend-focused educational project developed to demonstrate React.js and Redux Toolkit concepts.
@@ -241,5 +221,7 @@ ShopEase is a frontend-focused educational project developed to demonstrate Reac
 - Checkout is for demonstration purposes only.
 - No user authentication or backend account management is included.
 - Product information is provided by DummyJSON.
+
+---
 
 ⭐ _Developed as part of the Web Development Minor Project 05 learning activity._
